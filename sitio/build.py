@@ -206,8 +206,21 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     shutil.copytree(SITE, OUT, dirs_exist_ok=True,
                     ignore=shutil.ignore_patterns("build.py", "__pycache__"))
+    bust_cache()
     write_redirects()
     print(f"copiado a {OUT.relative_to(ROOT)}")
+
+
+def bust_cache():
+    """Agrega ?v=<hash del archivo> a CSS/JS/foto en docs/index.html, para que el
+    navegador baje la versión nueva cada vez que cambian (y no use una vieja en caché)."""
+    import hashlib
+    page = OUT / "index.html"
+    html = page.read_text(encoding="utf-8")
+    for asset in ["styles.css", "app.js", "data/source.js", "assets/foto.jpg"]:
+        h = hashlib.sha1((OUT / asset).read_bytes()).hexdigest()[:8]
+        html = re.sub(rf'(["(]){re.escape(asset)}(?:\?v=\w+)?([")])', rf"\g<1>{asset}?v={h}\g<2>", html)
+    page.write_text(html, encoding="utf-8")
 
 
 # Direcciones del sitio anterior que siguen funcionando (links compartidos, buscadores).
