@@ -1,21 +1,12 @@
----
-title: "Juan Pablo Carranza"
-image: foto2.png
-about:
-  id: hero-heading
-  template: trestles
-  image-shape: round
-  links:
-    - icon: linkedin
-      text: LinkedIn
-      href: https://ar.linkedin.com/in/juan-pablo-carranza-73666923
-    - icon: github
-      text: GitHub
-      href: https://github.com/carranzajuanp
-    - text: ORCID
-      href: https://orcid.org/0000-0003-4793-1323
+<!--
+Contenido del CV. Después de editar, correr:  python sitio/build.py
 
----
+- Bio: bloques .lang-es / .lang-en dentro de #hero-heading (un párrafo por bloque de texto).
+- Formación: "-   **Título** institución".
+- Trayectoria: una línea por cargo, en el orden en que querés que aparezca:
+  (AÑO - AÑO|actualmente|present) **Cargo** contexto opcional: descripción
+  "Consultor/Consultant" -> Consultoría; "Profesor/Académico/Academic" -> Docencia; resto -> Gestión.
+-->
 
 ::: {#hero-heading}
 
@@ -49,30 +40,30 @@ I am fortunate to be a university professor and researcher. I currently serve as
 
 ### Experiencia laboral (últimos 10 años)
 
-[2026 – actualmente]{.cv-date} **Subsecretario de Gestión Científica y Tecnológica de la Universidad Nacional de Córdoba**: Diseño e implementación de la política de becas de posgrado y subsidios a la investigación, junto a otras actividades transversales, como la política de comunicación pública de la ciencia y la articulación con diferentes organismos científicos locales e internacionales.
+(2026 - actualmente) **Subsecretario de Gestión Científica y Tecnológica de la Universidad Nacional de Córdoba**: Diseño e implementación de la política de becas de posgrado y subsidios a la investigación, junto a otras actividades transversales, como la política de comunicación pública de la ciencia y la articulación con diferentes organismos científicos locales e internacionales.
 
-[2020 – actualmente]{.cv-date} **Profesor Adjunto** en la Universidad Nacional de Córdoba, Argentina: Profesor de Estadística II para las Licenciaturas en Ciencia Política y Sociología de la Facultad de Ciencias Sociales de la UNC.
+(2020 - actualmente) **Profesor Adjunto** en la Universidad Nacional de Córdoba, Argentina: Profesor de Estadística II para las Licenciaturas en Ciencia Política y Sociología de la Facultad de Ciencias Sociales de la UNC.
 
-[2020 – actualmente]{.cv-date} **Profesor Adjunto** en la Universidad Nacional de Córdoba, Argentina: Profesor de Economía para la carrera Abogacía, de la Facultad de Derecho de la UNC.
+(2020 - actualmente) **Profesor Adjunto** en la Universidad Nacional de Córdoba, Argentina: Profesor de Economía para la carrera Abogacía, de la Facultad de Derecho de la UNC.
 
-[2025 – 2026]{.cv-date} **Director del Observatorio Social y Cultural para el Desarrollo Sostenible de la Universidad Nacional de Córdoba**: A cargo de la dirección integral del Observatorio, radicado en la Secretaría de Ciencia y Tecnología de la Universidad y conformado por nueve Facultades, que financia anualmente proyectos de investigación social de alto impacto.
+(2025 - 2026) **Director del Observatorio Social y Cultural para el Desarrollo Sostenible de la Universidad Nacional de Córdoba**: A cargo de la dirección integral del Observatorio, radicado en la Secretaría de Ciencia y Tecnología de la Universidad y conformado por nueve Facultades, que financia anualmente proyectos de investigación social de alto impacto.
 
-[2022 – 2026]{.cv-date} **Coordinador General del Programa de Ciencia de Datos de la Universidad Nacional de Córdoba y del Programa Universidad Abierta**: A cargo de la implementación del programa Universidad Abierta, que busca la apertura de información pública en la institución y, simultáneamente, de la construcción de tableros de control para la gestión de las diferentes unidades académicas que la integran.
+(2022 - 2026) **Coordinador General del Programa de Ciencia de Datos de la Universidad Nacional de Córdoba y del Programa Universidad Abierta**: A cargo de la implementación del programa Universidad Abierta, que busca la apertura de información pública en la institución y, simultáneamente, de la construcción de tableros de control para la gestión de las diferentes unidades académicas que la integran.
 
 
-[2020 – 2025]{.cv-date} **Coordinador Académico de la Maestría en Administración Pública** del Instituto de Investigación y Formación en Administración Pública (IIFAP) de la Facultad de Ciencias Sociales (UNC): A cargo de las designaciones docentes, evaluación y acreditación, y de la gestión integral de la carrera y su relación con los estudiantes. En el año 2022, luego de un esfuerzo relevante, logré la acreditación de la modalidad a distancia de la carrera por parte de CONEAU.
+(2020 - 2025) **Coordinador Académico de la Maestría en Administración Pública** del Instituto de Investigación y Formación en Administración Pública (IIFAP) de la Facultad de Ciencias Sociales (UNC): A cargo de las designaciones docentes, evaluación y acreditación, y de la gestión integral de la carrera y su relación con los estudiantes. En el año 2022, luego de un esfuerzo relevante, logré la acreditación de la modalidad a distancia de la carrera por parte de CONEAU.
 
-[2017 – 2023]{.cv-date} **Coordinador del Equipo de Ciencia de Datos** en la Infraestructura de Datos Espaciales de la Provincia de Córdoba, IDECOR: Encargado de liderar un magnífico equipo para estimar los valores del suelo urbano y rural en la provincia de Córdoba, Argentina, utilizando técnicas de machine learning.
+(2017 - 2023) **Coordinador del Equipo de Ciencia de Datos** en la Infraestructura de Datos Espaciales de la Provincia de Córdoba, IDECOR: Encargado de liderar un magnífico equipo para estimar los valores del suelo urbano y rural en la provincia de Córdoba, Argentina, utilizando técnicas de machine learning.
 
-[2022 – 2023]{.cv-date} **Consultor del Banco Interamericano de Desarrollo (BID)**: Mi misión consistió en generar información en el contexto del Foro para el Fortalecimiento del Potencial recaudador del Impuesto a la Propiedad de Bienes Inmuebles - Inteligencia Artificial y Big Data, aplicados a la valoración inmobiliaria en Bolivia. Redacción de informes sobre experiencias y metodologías de valuación masiva automatizada.
+(2022 - 2023) **Consultor del Banco Interamericano de Desarrollo (BID)**: Mi misión consistió en generar información en el contexto del Foro para el Fortalecimiento del Potencial recaudador del Impuesto a la Propiedad de Bienes Inmuebles - Inteligencia Artificial y Big Data, aplicados a la valoración inmobiliaria en Bolivia. Redacción de informes sobre experiencias y metodologías de valuación masiva automatizada.
 
-[2021 – 2022]{.cv-date} **Consultor del Banco Interamericano de Desarrollo (BID)**: Mi misión consistió en determinar a nivel nacional la desactualización de las valuaciones fiscales de los inmuebles urbanos en relación con los valores de mercado en Perú. En una segunda etapa, el proyecto incluyó el entrenamiento de un modelo de aprendizaje automático para predecir el valor de mercado de las propiedades en el área metropolitana de Lima.
+(2021 - 2022) **Consultor del Banco Interamericano de Desarrollo (BID)**: Mi misión consistió en determinar a nivel nacional la desactualización de las valuaciones fiscales de los inmuebles urbanos en relación con los valores de mercado en Perú. En una segunda etapa, el proyecto incluyó el entrenamiento de un modelo de aprendizaje automático para predecir el valor de mercado de las propiedades en el área metropolitana de Lima.
 
-[2021 – 2022]{.cv-date} **Consultor del Banco de Desarrollo de América Latina (CAF)**: Mi misión consistió en generar informes sobre el acceso a las oportunidades en cinco grandes ciudades latinoamericanas, abarcando aspectos como el suelo vacante, la movilidad, la estructura productiva y el nivel socioeconómico de la población, entre otros. El proyecto incluyó el diseño e implementación de un algoritmo para determinar la conectividad física de las ciudades y establecer la extensión de los sistemas urbanos a partir de la clasificación automatizada de imágenes satelitales.
+(2021 - 2022) **Consultor del Banco de Desarrollo de América Latina (CAF)**: Mi misión consistió en generar informes sobre el acceso a las oportunidades en cinco grandes ciudades latinoamericanas, abarcando aspectos como el suelo vacante, la movilidad, la estructura productiva y el nivel socioeconómico de la población, entre otros. El proyecto incluyó el diseño e implementación de un algoritmo para determinar la conectividad física de las ciudades y establecer la extensión de los sistemas urbanos a partir de la clasificación automatizada de imágenes satelitales.
 
-[2019 – 2020]{.cv-date} **Consultor del Banco de Desarrollo de América Latina (CAF)**: Mi misión consistió en generar un informe sobre el estado del arte en la detección de asentamientos informales a partir de imágenes satelitales, recopilando experiencias, los mejores métodos existentes en la actualidad y los límites de este tipo de iniciativas cuando son aplicadas como instrumento de política pública.
+(2019 - 2020) **Consultor del Banco de Desarrollo de América Latina (CAF)**: Mi misión consistió en generar un informe sobre el estado del arte en la detección de asentamientos informales a partir de imágenes satelitales, recopilando experiencias, los mejores métodos existentes en la actualidad y los límites de este tipo de iniciativas cuando son aplicadas como instrumento de política pública.
 
-[2014 – 2016]{.cv-date} **Coordinador Académico de Educación a Distancia en la Universidad Siglo 21**: Coordinación de actividades docentes para la planificación de actividades y diseño de material para la plataforma de e-learning. Coordinación de actividades docentes para los procesos de acreditación de carreras. Diseño de instrumentos para el seguimiento de alumnos y la gestión de la masividad en entornos virtuales.
+(2014 - 2016) **Coordinador Académico de Educación a Distancia en la Universidad Siglo 21**: Coordinación de actividades docentes para la planificación de actividades y diseño de material para la plataforma de e-learning. Coordinación de actividades docentes para los procesos de acreditación de carreras. Diseño de instrumentos para el seguimiento de alumnos y la gestión de la masividad en entornos virtuales.
 
 :::
 

@@ -1,13 +1,13 @@
 """
-Genera el sitio estático v2 a partir de las mismas fuentes que el sitio Quarto:
+Genera el sitio a partir del contenido:
 
-  - CONTENT_DIR/index.qmd        -> bio, formación y experiencia (bloques .lang-es / .lang-en)
-  - CONTENT_DIR/<sección>/*.bib  -> artículos, congresos y divulgación
+  - contenido/cv.qmd   -> bio, formación y trayectoria (bloques .lang-es / .lang-en)
+  - contenido/*.bib    -> artículos, congresos y divulgación
 
 y lo copia a docs/, que es lo que sirve GitHub Pages (https://carranzajuanp.github.io/cv/).
 
-Uso (desde la raíz del repo):   python v2/build.py
-Solo usa la librería estándar. No escribe fuera de v2/data/ y docs/.
+Uso (desde la raíz del repo):   python sitio/build.py
+Solo usa la librería estándar. No escribe fuera de sitio/data/ y docs/.
 """
 import json
 import re
@@ -15,21 +15,20 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-V2 = ROOT / "v2"
+SITE = ROOT / "sitio"
 OUT = ROOT / "docs"
 
-# Carpeta de donde se lee el contenido. Hoy: tu copia editada en _v2/.
-# Si pasás esos cambios a la raíz, cambiá esto a ROOT.
-CONTENT_DIR = ROOT / "_v2"
+CONTENT_DIR = ROOT / "contenido"
+CV_FILE = CONTENT_DIR / "cv.qmd"
 
 BIBS = [
-    ("publicaciones/journals.bib", "article"),
-    ("congresos/congresos.bib", "proceedings"),
-    ("divulgacion/reportes.bib", "outreach"),
+    ("articulos.bib", "article"),
+    ("congresos.bib", "proceedings"),
+    ("divulgacion.bib", "outreach"),
 ]
 
 
-# ------------------------------------------------------------------ index.qmd
+# ------------------------------------------------------------------ cv.qmd
 def lang_blocks(text):
     """Devuelve lista de (lang, contenido) de los bloques ::: {.lang-xx} ... :::"""
     out = []
@@ -193,20 +192,20 @@ def parse_pubs():
 
 # ------------------------------------------------------------------ main
 def main():
-    content = parse_index(CONTENT_DIR / "index.qmd")
+    content = parse_index(CV_FILE)
     pubs = parse_pubs()
-    js = ("// GENERADO por v2/build.py desde index.qmd y los .bib — no editar a mano.\n"
+    js = ("// GENERADO por sitio/build.py desde contenido/ — no editar a mano.\n"
           "window.SOURCE = " + json.dumps({"content": content, "pubs": pubs}, ensure_ascii=False, indent=1) + ";\n")
-    (V2 / "data").mkdir(exist_ok=True)
-    (V2 / "data" / "source.js").write_text(js, encoding="utf-8")
+    (SITE / "data").mkdir(exist_ok=True)
+    (SITE / "data" / "source.js").write_text(js, encoding="utf-8")
 
     n = {c: sum(p["cat"] == c for p in pubs) for _, c in BIBS}
     print(f"experiencia ES/EN: {len(content['experience'].get('es', []))}/{len(content['experience'].get('en', []))}"
           f" · formación: {len(content['education'].get('es', []))} · publicaciones: {n}")
 
     OUT.mkdir(parents=True, exist_ok=True)
-    shutil.copytree(V2, OUT, dirs_exist_ok=True,
-                    ignore=shutil.ignore_patterns("build.py", "__pycache__", "README.md", ".gitignore"))
+    shutil.copytree(SITE, OUT, dirs_exist_ok=True,
+                    ignore=shutil.ignore_patterns("build.py", "__pycache__"))
     write_redirects()
     print(f"copiado a {OUT.relative_to(ROOT)}")
 

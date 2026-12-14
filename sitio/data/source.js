@@ -1,4 +1,4 @@
-// GENERADO por v2/build.py desde index.qmd y los .bib — no editar a mano.
+// GENERADO por sitio/build.py desde contenido/ — no editar a mano.
 window.SOURCE = {
  "content": {
   "bio": {
