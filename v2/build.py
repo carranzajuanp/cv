@@ -4,10 +4,10 @@ Genera el sitio estático v2 a partir de las mismas fuentes que el sitio Quarto:
   - CONTENT_DIR/index.qmd        -> bio, formación y experiencia (bloques .lang-es / .lang-en)
   - CONTENT_DIR/<sección>/*.bib  -> artículos, congresos y divulgación
 
-y lo copia a docs/v2/ para que GitHub Pages lo sirva.
+y lo copia a docs/, que es lo que sirve GitHub Pages (https://carranzajuanp.github.io/cv/).
 
 Uso (desde la raíz del repo):   python v2/build.py
-Solo usa la librería estándar. No escribe fuera de v2/data/ y docs/v2/.
+Solo usa la librería estándar. No escribe fuera de v2/data/ y docs/.
 """
 import json
 import re
@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 V2 = ROOT / "v2"
-OUT = ROOT / "docs" / "v2"
+OUT = ROOT / "docs"
 
 # Carpeta de donde se lee el contenido. Hoy: tu copia editada en _v2/.
 # Si pasás esos cambios a la raíz, cambiá esto a ROOT.
@@ -206,8 +206,34 @@ def main():
 
     OUT.mkdir(parents=True, exist_ok=True)
     shutil.copytree(V2, OUT, dirs_exist_ok=True,
-                    ignore=shutil.ignore_patterns("build.py", "__pycache__", "README.md"))
+                    ignore=shutil.ignore_patterns("build.py", "__pycache__", "README.md", ".gitignore"))
+    write_redirects()
     print(f"copiado a {OUT.relative_to(ROOT)}")
+
+
+# Direcciones del sitio anterior que siguen funcionando (links compartidos, buscadores).
+REDIRECTS = {
+    "v2/index.html": "../",
+    "publicaciones/index.html": "../#produccion",
+    "congresos/index.html": "../#produccion",
+    "divulgacion/index.html": "../#produccion",
+    "recursos/index.html": "../#produccion",
+    "projects/index.html": "../",
+    "about.html": "./",
+}
+
+
+def write_redirects():
+    for rel, target in REDIRECTS.items():
+        f = OUT / rel
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(
+            '<!doctype html><html lang="es"><head><meta charset="utf-8">'
+            f'<meta http-equiv="refresh" content="0; url={target}">'
+            f'<link rel="canonical" href="{target}"><title>Juan Pablo Carranza</title></head>'
+            f'<body><a href="{target}">Juan Pablo Carranza</a></body></html>\n',
+            encoding="utf-8",
+        )
 
 
 if __name__ == "__main__":
