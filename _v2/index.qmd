@@ -1,0 +1,115 @@
+---
+title: "Juan Pablo Carranza"
+image: foto2.png
+about:
+  id: hero-heading
+  template: trestles
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://ar.linkedin.com/in/juan-pablo-carranza-73666923
+    - icon: github
+      text: GitHub
+      href: https://github.com/carranzajuanp
+    - text: ORCID
+      href: https://orcid.org/0000-0003-4793-1323
+
+---
+
+::: {#hero-heading}
+
+::: {.lang-es}
+Soy Economista, Doctor en Política Pública y Magister en Administración Pública. Durante mi carrera he tenido la posibilidad de gestionar proyectos trascendentales, integrados por personas altamente calificadas, tanto en el ámbito de la educación de grado y posgrado, como en la búsqueda de eficiencia y equidad en la política fiscal de los gobiernos subnacionales de América Latina.
+
+En el ámbito profesional, me he desempeñado como Consultor de diversos organismos multinacionales para la implementación de políticas de valuación de inmuebles mediante la aplicación de técnicas de aprendizaje computacional. También he asesorado sobre el acceso a oportunidades urbanas y al desarrollo como motor de ciudades más equitativas.
+
+Tengo la enorme suerte de ser docente e investigador universitario. Actualmente soy Subsecretario de Gestión Científica y Tecnológica de la Universidad Nacional de Córdoba, y anteriormente dirigí el Observatorio Social y Cultural de la Secretaría de Ciencia y Tecnología. Me desempeño como Profesor Adjunto de Estadística II en la Facultad de Ciencias Sociales, y Profesor Adjunto de Economía en la Facultad de Derecho, en todos los casos en la Universidad Nacional de Córdoba. Además, dicto diferentes cursos de posgrado vinculados a la aplicación de metodologías cuantitativas a las políticas públicas.
+:::
+
+::: {.lang-en}
+I am an economist with a PhD in Public Policy and a Master's in Public Administration. Throughout my career I have had the opportunity to lead transformative projects, built by highly qualified teams, both in undergraduate and graduate education and in the pursuit of efficiency and equity in the fiscal policy of subnational governments in Latin America.
+
+Professionally, I have served as a consultant to several multilateral organizations on the implementation of property valuation policies using machine learning techniques. I have also advised on access to urban opportunities and development as a driver of more equitable cities.
+
+I am fortunate to be a university professor and researcher. I currently serve as Undersecretary for Scientific and Technological Management at the Universidad Nacional de Córdoba, and previously directed the Social and Cultural Observatory of the Secretariat of Science and Technology. I am Associate Professor of Statistics II at the Faculty of Social Sciences and Associate Professor of Economics at the Faculty of Law, both at the Universidad Nacional de Córdoba. I also teach graduate courses on the application of quantitative methods to public policy.
+:::
+
+:::
+
+::: {.lang-es}
+
+### Educación
+
+-   **Doctor en Administración y Política Pública** por la Facultad de Ciencias Sociales de la Universidad Nacional de Córdoba.
+
+-   **Magister en Administración Pública** por la Facultad de Ciencias Sociales de la Universidad Nacional de Córdoba.
+
+-   **Licenciado en Economía** por la Facultad de Ciencias Económicas de la Universidad Nacional de Córdoba.
+
+### Experiencia laboral (últimos 10 años)
+
+[2026 – actualmente]{.cv-date} **Subsecretario de Gestión Científica y Tecnológica de la Universidad Nacional de Córdoba**: Diseño e implementación de la política de becas de posgrado y subsidios a la investigación, junto a otras actividades transversales, como la política de comunicación pública de la ciencia y la articulación con diferentes organismos científicos locales e internacionales.
+
+[2020 – actualmente]{.cv-date} **Profesor Adjunto** en la Universidad Nacional de Córdoba, Argentina: Profesor de Estadística II para las Licenciaturas en Ciencia Política y Sociología de la Facultad de Ciencias Sociales de la UNC.
+
+[2020 – actualmente]{.cv-date} **Profesor Adjunto** en la Universidad Nacional de Córdoba, Argentina: Profesor de Economía para la carrera Abogacía, de la Facultad de Derecho de la UNC.
+
+[2025 – 2026]{.cv-date} **Director del Observatorio Social y Cultural para el Desarrollo Sostenible de la Universidad Nacional de Córdoba**: A cargo de la dirección integral del Observatorio, radicado en la Secretaría de Ciencia y Tecnología de la Universidad y conformado por nueve Facultades, que financia anualmente proyectos de investigación social de alto impacto.
+
+[2022 – 2026]{.cv-date} **Coordinador General del Programa de Ciencia de Datos de la Universidad Nacional de Córdoba y del Programa Universidad Abierta**: A cargo de la implementación del programa Universidad Abierta, que busca la apertura de información pública en la institución y, simultáneamente, de la construcción de tableros de control para la gestión de las diferentes unidades académicas que la integran.
+
+
+[2020 – 2025]{.cv-date} **Coordinador Académico de la Maestría en Administración Pública** del Instituto de Investigación y Formación en Administración Pública (IIFAP) de la Facultad de Ciencias Sociales (UNC): A cargo de las designaciones docentes, evaluación y acreditación, y de la gestión integral de la carrera y su relación con los estudiantes. En el año 2022, luego de un esfuerzo relevante, logré la acreditación de la modalidad a distancia de la carrera por parte de CONEAU.
+
+[2017 – 2023]{.cv-date} **Coordinador del Equipo de Ciencia de Datos** en la Infraestructura de Datos Espaciales de la Provincia de Córdoba, IDECOR: Encargado de liderar un magnífico equipo para estimar los valores del suelo urbano y rural en la provincia de Córdoba, Argentina, utilizando técnicas de machine learning.
+
+[2022 – 2023]{.cv-date} **Consultor del Banco Interamericano de Desarrollo (BID)**: Mi misión consistió en generar información en el contexto del Foro para el Fortalecimiento del Potencial recaudador del Impuesto a la Propiedad de Bienes Inmuebles - Inteligencia Artificial y Big Data, aplicados a la valoración inmobiliaria en Bolivia. Redacción de informes sobre experiencias y metodologías de valuación masiva automatizada.
+
+[2021 – 2022]{.cv-date} **Consultor del Banco Interamericano de Desarrollo (BID)**: Mi misión consistió en determinar a nivel nacional la desactualización de las valuaciones fiscales de los inmuebles urbanos en relación con los valores de mercado en Perú. En una segunda etapa, el proyecto incluyó el entrenamiento de un modelo de aprendizaje automático para predecir el valor de mercado de las propiedades en el área metropolitana de Lima.
+
+[2021 – 2022]{.cv-date} **Consultor del Banco de Desarrollo de América Latina (CAF)**: Mi misión consistió en generar informes sobre el acceso a las oportunidades en cinco grandes ciudades latinoamericanas, abarcando aspectos como el suelo vacante, la movilidad, la estructura productiva y el nivel socioeconómico de la población, entre otros. El proyecto incluyó el diseño e implementación de un algoritmo para determinar la conectividad física de las ciudades y establecer la extensión de los sistemas urbanos a partir de la clasificación automatizada de imágenes satelitales.
+
+[2019 – 2020]{.cv-date} **Consultor del Banco de Desarrollo de América Latina (CAF)**: Mi misión consistió en generar un informe sobre el estado del arte en la detección de asentamientos informales a partir de imágenes satelitales, recopilando experiencias, los mejores métodos existentes en la actualidad y los límites de este tipo de iniciativas cuando son aplicadas como instrumento de política pública.
+
+[2014 – 2016]{.cv-date} **Coordinador Académico de Educación a Distancia en la Universidad Siglo 21**: Coordinación de actividades docentes para la planificación de actividades y diseño de material para la plataforma de e-learning. Coordinación de actividades docentes para los procesos de acreditación de carreras. Diseño de instrumentos para el seguimiento de alumnos y la gestión de la masividad en entornos virtuales.
+
+:::
+
+::: {.lang-en}
+
+### Education
+
+-   **PhD in Public Administration and Public Policy**, Faculty of Social Sciences, Universidad Nacional de Córdoba.
+
+-   **Master's in Public Administration**, Faculty of Social Sciences, Universidad Nacional de Córdoba.
+
+-   **BA in Economics**, Faculty of Economic Sciences, Universidad Nacional de Córdoba.
+
+### Work experience (last 10 years)
+
+(2026 - present) **Undersecretary for Scientific and Technological Management, Universidad Nacional de Córdoba**: Design and implementation of the university's graduate fellowship and research grant policies, along with cross-cutting initiatives such as public science communication and coordination with local and international scientific institutions.
+
+(2020 - present) **Associate Professor** at the Universidad Nacional de Córdoba, Argentina: Professor of Statistics II for the Political Science and Sociology degrees at the Faculty of Social Sciences (UNC).
+
+(2020 - present) **Associate Professor** at the Universidad Nacional de Córdoba, Argentina: Professor of Economics for the Law degree at the Faculty of Law (UNC).
+
+(2025 - 2026) **Director of the Social and Cultural Observatory for Sustainable Development, Universidad Nacional de Córdoba**: Responsible for the overall management of the Observatory, based at the university's Secretariat of Science and Technology and made up of nine faculties, which funds high-impact social research projects every year.
+
+(2022 - 2026) **General Coordinator of the Data Science Program and the Open University Program, Universidad Nacional de Córdoba**: Responsible for implementing the Open University program, which seeks to open the institution's public information while building management dashboards for its academic units.
+
+(2020 - 2025) **Academic Coordinator of the Master's in Public Administration**, Institute for Research and Training in Public Administration (IIFAP), Faculty of Social Sciences (UNC): Responsible for faculty appointments, evaluation and accreditation, and the overall management of the program and its relationship with students. In 2022, after a significant effort, I secured CONEAU accreditation for the program's distance-learning track.
+
+(2017 - 2023) **Data Science Team Lead** at the Spatial Data Infrastructure of the Province of Córdoba (IDECOR): Led an outstanding team that estimated urban and rural land values across the province of Córdoba, Argentina, using machine learning techniques.
+
+(2022 - 2023) **Consultant, Inter-American Development Bank (IDB)**: Produced evidence for the Forum for Strengthening the Revenue Potential of the Property Tax — Artificial Intelligence and Big Data applied to property valuation in Bolivia. Authored reports on experiences and methodologies for automated mass appraisal.
+
+(2021 - 2022) **Consultant, Inter-American Development Bank (IDB)**: Measured, at the national level, how outdated the fiscal valuations of urban properties were relative to market values in Peru. In a second stage, the project included training a machine learning model to predict property market values in metropolitan Lima.
+
+(2021 - 2022) **Consultant, Development Bank of Latin America (CAF)**: Produced reports on access to opportunities in five major Latin American cities, covering vacant land, mobility, productive structure and the socioeconomic level of the population, among other aspects. The project included designing and implementing an algorithm to measure the physical connectivity of cities and delineate urban systems through automated classification of satellite imagery.
+
+(2019 - 2020) **Consultant, Development Bank of Latin America (CAF)**: Produced a state-of-the-art report on detecting informal settlements from satellite imagery, compiling experiences, today's best methods, and the limits of such initiatives when applied as public policy instruments.
+
+(2014 - 2016) **Academic Coordinator of Distance Education, Universidad Siglo 21**: Coordinated faculty in planning activities and designing materials for the e-learning platform, and in degree accreditation processes. Designed instruments for student follow-up and for managing large-scale virtual learning environments.
+
+:::

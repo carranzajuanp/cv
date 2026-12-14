@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap");
+
+$font-family-sans-serif: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+
+$body-bg: #fdfcfa;
+$body-color: #22303c;
+$primary: #1a5276;
+$link-color: #1a5276;
+$link-decoration: none;
+$link-hover-decoration: underline;
+
+$navbar-bg: #fdfcfa;
+$navbar-fg: #4a5966;
+$navbar-hl: #1a5276;
+$footer-bg: #fdfcfa;
+$footer-fg: #7a8590;
